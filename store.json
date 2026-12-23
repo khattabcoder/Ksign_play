@@ -16,7 +16,9 @@
       "localizedDescription": "لوبي",
       "iconURL": "https://raw.githubusercontent.com/khattabcoder/Ksign_play/refs/heads/main/icons/com.lube.abd-2.8.3.png",
       "screenshots": {
-        "iphone": [],
+        "iphone": [
+          "https://raw.githubusercontent.com/khattabcoder/Ksign_play/refs/heads/main/shots/com.lube.abd/AQADHBRrG9VsYVF-.jpg"
+        ],
         "ipad": []
       },
       "size": 4912216,
