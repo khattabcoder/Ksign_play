@@ -1,0 +1,70 @@
+{
+  "name": "iStore",
+  "identifier": "istore.store",
+  "apps": [
+    {
+      "name": "Esign",
+      "bundleIdentifier": "com.khattab.esign",
+      "developerName": "khattab0x",
+      "subtitle": "Esign",
+      "version": "1.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Esign.ipa/Esign.ipa",
+      "localizedDescription": "تطبيق ESign بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/ba8467362d5f88f64fc96a4d2c1abae5e1b16d8d/icons/IMG_3695.jpeg",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3696.jpeg",
+          "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3697.jpeg",
+          "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3698.jpeg"
+        ],
+        "ipad": [
+          "https://github.com/khattab0x/TodayStore/blob/edef3669cc0561aaed736ad293434a50c02a0e42/ipad/IMG_4084.jpeg",
+          "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3697.jpeg",
+          "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3698.jpeg"
+        ]
+      },
+      "size": 7100000,
+      "category": "jailbreak"
+    },
+    {
+      "name": "Scarlet",
+      "bundleIdentifier": "com.khattab.scarlet",
+      "developerName": "khattab0x",
+      "subtitle": "Scarlet",
+      "version": "2.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/Scarlet.ipa",
+      "localizedDescription": "تطبيق Scarlet بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/92a14b73bd8d7737c83c69554714e74956608370/icons/IMG_3699.jpeg",
+      "size": 6200000,
+      "category": "jailbreak"
+    },
+    {
+      "name": "Osign",
+      "bundleIdentifier": "com.khattab.osign",
+      "developerName": "khattab0x",
+      "subtitle": "لتوقيع التطبيقات",
+      "version": "2.4.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Osign/Osign_2.4.0.ipa",
+      "localizedDescription": "تطبيق Osign لتوقيع التطبيقات.\n\n- أحدث إصدار.\n- مُعرب بشكل كامل (حصرياً من Ksign للجميع).\n\n* لسنا مطورين التطبيق، فقط قمنا بتعريبه.",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/f6075abcf04e79fa76769930eda7f4296162c01a/icons/IMG_3707.jpeg",
+      "size": 16500000,
+      "category": "jailbreak"
+    },
+    {
+      "name": "تطبيق الصافره",
+      "bundleIdentifier": "com.khattab.safara",
+      "developerName": "khattab0x",
+      "subtitle": "تطبيق الصافره",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/default.ipa",
+      "localizedDescription": "تطبيق الصافره بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/icon.png",
+      "size": 0,
+      "category": "jailbreak"
+    }
+  ]
+}
