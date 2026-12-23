@@ -1,16 +1,26 @@
 {
-  "name": "iStore",
-  "identifier": "istore.store",
+  "name": "تطبيقات الجلبريك",
+  "identifier": "com.khattab.ksign.source.jailbreak",
+  "subtitle": "تطبيقات الجلبريك",
+  "description": "مصدر تطبيقات الجلبريك",
+  "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/icon.png",
   "apps": [
     {
       "name": "Lube",
       "bundleIdentifier": "com.lube.abd",
+      "developerName": "khattab0x",
+      "subtitle": "Lube",
       "version": "2.8.3",
-      "size": 4912216,
+      "versionDate": "2026-12-23",
       "downloadURL": "https://github.com/khattabcoder/Ksign_play/releases/download/ipa/com.lube.abd-2.8.3.ipa",
-      "category": "games",
+      "localizedDescription": "لوبي",
       "iconURL": "https://raw.githubusercontent.com/khattabcoder/Ksign_play/refs/heads/main/icons/com.lube.abd-2.8.3.png",
-      "localizedDescription": "ببجي"
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
+      "size": 4912216,
+      "category": "jailbreak"
     },
     {
       "name": "Esign",
@@ -47,6 +57,10 @@
       "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/Scarlet.ipa",
       "localizedDescription": "تطبيق Scarlet بصيغة IPA",
       "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/92a14b73bd8d7737c83c69554714e74956608370/icons/IMG_3699.jpeg",
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
       "size": 6200000,
       "category": "jailbreak"
     },
@@ -60,6 +74,10 @@
       "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Osign/Osign_2.4.0.ipa",
       "localizedDescription": "تطبيق Osign لتوقيع التطبيقات.\n\n- أحدث إصدار.\n- مُعرب بشكل كامل (حصرياً من Ksign للجميع).\n\n* لسنا مطورين التطبيق، فقط قمنا بتعريبه.",
       "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/f6075abcf04e79fa76769930eda7f4296162c01a/icons/IMG_3707.jpeg",
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
       "size": 16500000,
       "category": "jailbreak"
     },
@@ -73,8 +91,13 @@
       "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/default.ipa",
       "localizedDescription": "تطبيق الصافره بصيغة IPA",
       "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/icon.png",
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
       "size": 0,
       "category": "jailbreak"
     }
-  ]
+  ],
+  "news": []
 }
