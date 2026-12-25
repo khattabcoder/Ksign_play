@@ -1,5 +1,17 @@
 {
  "name": "Dsign",
  "identifier": "Dsign",
- "apps": []
+ "apps": [
+  {
+   "name": "Lube",
+   "developerName": "KhaTtaB",
+   "localizedDescription": "بايو",
+   "category": "iq",
+   "version": "2.8.3",
+   "size": 4912216,
+   "downloadURL": "https://github.com/khattabcoder/Ksign_play/releases/tag/ipas",
+   "iconURL": "https://raw.githubusercontent.com/khattabcoder/Ksign_play/main/files/img/1798170052_251.png",
+   "screenshotURLs": []
+  }
+ ]
 }
